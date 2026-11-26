@@ -87,6 +87,23 @@ We need to enforce the allowed values.
 
 for this purpose we use "Literal"
 
+# Subgraphs :
+ A Subgraph is a graph inside another graph.
+ In LangGraph, we can divide a large workflow into smaller, independent workflows and then connect them to create a larger application.
+
+ # RAG with Agents - (Agentic RAG)
+ ![alt text](image.png)
+
+ Traditional RAG: predefined retrieval pipeline.
+Agentic RAG: LLM makes decisions about retrieval and other available tools.
+
+
+
+
+
+
+
+
 
 
 
