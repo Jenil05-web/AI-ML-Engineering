@@ -13,7 +13,7 @@ In parallel workflows, multiple branches execute together.
 
 In conditional workflows, the next step is selected based on a condition or decision.
 
-Uses add_conditional_edges() for dynamic routing.
+-> Uses add_conditional_edges() for dynamic routing.
 
 # Tool Calling :
 Tool calling allows an LLM to request the execution of external functions or tools when it needs additional capabilities.

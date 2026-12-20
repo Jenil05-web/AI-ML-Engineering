@@ -15,7 +15,6 @@ class SupportState(TypedDict):
     query:str
     category: str
     response:str
-
     # Node 1 :Classify query 
 
 def classify_query(state:SupportState):

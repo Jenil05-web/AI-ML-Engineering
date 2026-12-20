@@ -13,7 +13,7 @@ llm = ChatOpenAI(
     temperature = 0
      )
 
-# Define Shared State for the paraller workflow
+# Define Shared State for the parallel workflow
 
 class ParallelState(TypedDict):
     topic : str

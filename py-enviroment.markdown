@@ -1,16 +1,16 @@
 # Below are the steps which is needed to initialise the python enviroment ( terminal )
 
-Step 1 : 
+# Step 1 : 
 
-# "uv init" (Project initialized) ##
+"uv init" -- (Project initialized) ##
 
-Step 2 : Create virtual environment
+# Step 2 : Create virtual environment
 
-# "uv venv" ##
+ "uv venv" ##
 
-Step 3 : Activate the environment
+# Step 3 : Activate the environment
 
-# .venv\Scripts\activate  ##
+.venv\Scripts\activate  
 
 And Done ! Enjoy ! 
 
