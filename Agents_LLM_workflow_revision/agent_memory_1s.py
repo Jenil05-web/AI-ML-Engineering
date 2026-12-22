@@ -6,7 +6,7 @@ from langchain_core.messages import HumanMessage
 
 from langgraph.graph import StateGraph, START
 from langgraph.graph.message import add_messages
-from langgraph.checkpoint.memory import InMemorySaver
+from langgraph.checkpoint.memory import InMemorySaver # main component of short term memory
 from dotenv import load_dotenv
 
 load_dotenv()

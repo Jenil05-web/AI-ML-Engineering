@@ -97,14 +97,37 @@ for this purpose we use "Literal"
  Traditional RAG: predefined retrieval pipeline.
 Agentic RAG: LLM makes decisions about retrieval and other available tools.
 
+# LLM GateWay :
+An LLM Gateway provides a unified access layer for interacting with multiple LLM providers, MCPs 
+Instead of heavily coupling our application to one provider, we can use a common interface to access different models.
+LiteLLM is an Opensource SDK which is used for making LLMGateways (https://www.litellm.ai/)
 
+And if we want to bind our LLM gateway with existing Langgraph architecture then the only change which we have to make is that
+in the  rag_agent.py file , change only this : 
+import os
 
+llm = ChatOpenAI(
+    model="primary_model",
+    base_url="http://127.0.0.1:4000/v1",
+    api_key=os.environ["LITELLM_MASTER_KEY"],
+    temperature=0,
+    max_retries=0
+).bind_tools(tools)
 
+![alt text](image-1.png)
+![alt text](image-2.png)
 
+# FastMCP :
 
+It is an Opensource library which helps us to instantly make MCPs for our server 
+It can convert any tool and host it as a MCP
+(https://gofastmcp.com/docs/getting-started/quickstart)
 
+# Multi Agent Systems : 
+A multi-agent system consists of multiple AI agents that work together to accomplish a larger task.
+![alt text](image-3.png)
 
-
+LangChain provides "create_agent()" as a higher-level interface that handles the standard model and tool execution loop for us. It is built on LangGraph 
 
 
 
