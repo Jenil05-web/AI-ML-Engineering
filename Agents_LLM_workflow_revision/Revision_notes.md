@@ -97,6 +97,20 @@ for this purpose we use "Literal"
  Traditional RAG: predefined retrieval pipeline.
 Agentic RAG: LLM makes decisions about retrieval and other available tools.
 
+Hybrid Search : -> Semantic search + Keyword search. (Meaning based search technique + Word based search technique)
+BM25 is a keyword-based document ranking algorithm.
+
+Reciprocal Rank fusion technique (RRF) is used to combine both the results of Semantic search and BM25 search
+![alt text](image-6.png)
+
+ReRanking :
+Hybrid Search improves our ability to retrieve relevant documents, but it doesn't guarantee that the most useful documents appear at the top.
+![alt text](image-8.png)
+A reranker takes the initially retrieved documents, evaluates their relevance to the user's question more closely, and reorders them.
+
+Bi encoder and cross encoder : 
+![alt text](image-7.png)
+
 # LLM GateWay :
 An LLM Gateway provides a unified access layer for interacting with multiple LLM providers, MCPs 
 Instead of heavily coupling our application to one provider, we can use a common interface to access different models.
@@ -128,7 +142,17 @@ A multi-agent system consists of multiple AI agents that work together to accomp
 ![alt text](image-3.png)
 
 LangChain provides "create_agent()" as a higher-level interface that handles the standard model and tool execution loop for us. It is built on LangGraph 
+Supervisor agent is used for coordinating the multiple agents
+A supervisor is an agent responsible for coordinating other specialized agents
+![alt text](image-4.png)
 
+Parallel Agent Execution : 
+![alt text](image-5.png)
+
+Agent Handoffs :
+One agent can transfer control to another agent instead of always returning control to a supervisor.
+
+RAG Evaluation : 
 
 
 
